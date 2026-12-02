@@ -52,7 +52,6 @@ Review your settings and click Create user. Save the console sign-in URL and cre
 <img width="1916" height="108<img width="1910" height="792" alt="Screenshot 2026-10-23 134332" src="https://github.com/user-attachments/assets/bc27f234-1efa-4ffb-bd10-0c54e344c0a6" />
 <img width="722" height="462" alt="Screenshot 2026-10-26 154612" src="https://github.com/user-attachments/assets/133b28aa-edef-489c-8b61-6a9c17204d05" />
 <img width="1913" height="847" alt="Screenshot 2026-10-26 154627" src="https://github.com/user-attachments/assets/8f78c829-8d7c-44b4-8367-6bceb71fefe0" />
-<img width="1913" height="847" alt="Screenshot 2026-10-26 154627" src="https://github.com/user-attachments/assets/343ad30d-87ca-4641-8a96-1caa77835ce9" />
 
 
 
